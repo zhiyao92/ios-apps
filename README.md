@@ -32,19 +32,19 @@ landing page uses.
 
 | App | App Store | Landing page |
 |---|---|---|
-| Deploy Studio | [Open](https://apps.apple.com/my/app/deploy-studio/id6806610127) | [deploy-studio-landing](https://zhiyao92.github.io/deploy-studio-landing/) |
+| Deploy Studio | [Open](https://apps.apple.com/my/app/deploy-studio/id6806610127) | [kelvapp.com/deploy-studio](https://kelvapp.com/deploy-studio/) |
 | Tessera | [Open](https://apps.apple.com/my/app/tessera-cards-to-wallet/id6805912317) | [tessera-landing](https://zhiyao92.github.io/tessera-landing/) |
 | Squooshy: Compress Files | [Open](https://apps.apple.com/my/app/squooshy-compress-files/id6814318537) | — |
 | Earnings | [Open](https://apps.apple.com/my/app/earnings-admob-adsense/id6805533312) | [earnings/](https://zhiyao92.github.io/ios-apps/earnings/) — hosted here, its app repo is private |
-| Bondify: The Couples Edition | [Open](https://apps.apple.com/us/app/bondify-the-couples-edition/id6761910667) | [bondify-landing](https://zhiyao92.github.io/bondify-landing/) |
-| DishSpin: What to Eat Wheel | [Open](https://apps.apple.com/us/app/dishspin/id6760835509) | [dishspin-landing](https://zhiyao92.github.io/dishspin-landing/) |
-| Beam: Learn Thai & Speak It | [Open](https://apps.apple.com/us/app/beam-learn-thai-speak-it/id6480093061) | [beam-landing](https://zhiyao92.github.io/beam-landing/) |
-| Provision | [Open](https://apps.apple.com/us/app/provision/id1538554089) | [provision-landing](https://zhiyao92.github.io/provision-landing/) |
-| InstantMessage: No-Save Chat | [Open](https://apps.apple.com/us/app/instantmessage-no-save-chat/id1540915370) | [quickapp-landing](https://zhiyao92.github.io/quickapp-landing/) |
-| LDS Quotes: Daily Inspiration | [Open](https://apps.apple.com/us/app/lds-quotes-daily-inspiration/id1506121689) | [lds-quotes-landing](https://zhiyao92.github.io/lds-quotes-landing/) |
-| Malaysia Pocket | [Open](https://apps.apple.com/us/app/malaysia-pocket/id1504421248) | [malaysia-pocket-landing](https://zhiyao92.github.io/malaysia-pocket-landing/) |
-| LDS Priesthood: Ordinances | [Open](https://apps.apple.com/us/app/lds-priesthood-ordinances/id1502509285) | [lds-priesthood-landing](https://zhiyao92.github.io/lds-priesthood-landing/) |
-| LDS Conferences | [Open](https://apps.apple.com/us/app/lds-conferences/id1483787977) | [lds-conferences-landing](https://zhiyao92.github.io/lds-conferences-landing/) |
+| Bondify: The Couples Edition | [Open](https://apps.apple.com/us/app/bondify-the-couples-edition/id6761910667) | [kelvapp.com/bondify](https://kelvapp.com/bondify/) |
+| DishSpin: What to Eat Wheel | [Open](https://apps.apple.com/us/app/dishspin/id6760835509) | [kelvapp.com/dishspin](https://kelvapp.com/dishspin/) |
+| Beam: Learn Thai & Speak It | [Open](https://apps.apple.com/us/app/beam-learn-thai-speak-it/id6480093061) | [kelvapp.com/beam](https://kelvapp.com/beam/) |
+| Provision | [Open](https://apps.apple.com/us/app/provision/id1538554089) | [kelvapp.com/provision](https://kelvapp.com/provision/) |
+| InstantMessage: No-Save Chat | [Open](https://apps.apple.com/us/app/instantmessage-no-save-chat/id1540915370) | [kelvapp.com/instantmessage](https://kelvapp.com/instantmessage/) |
+| LDS Quotes: Daily Inspiration | [Open](https://apps.apple.com/us/app/lds-quotes-daily-inspiration/id1506121689) | [kelvapp.com/lds-quotes](https://kelvapp.com/lds-quotes/) |
+| Malaysia Pocket | [Open](https://apps.apple.com/us/app/malaysia-pocket/id1504421248) | [kelvapp.com/malaysia-pocket](https://kelvapp.com/malaysia-pocket/) |
+| LDS Priesthood: Ordinances | [Open](https://apps.apple.com/us/app/lds-priesthood-ordinances/id1502509285) | [kelvapp.com/lds-priesthood](https://kelvapp.com/lds-priesthood/) |
+| LDS Conferences | [Open](https://apps.apple.com/us/app/lds-conferences/id1483787977) | [kelvapp.com/lds-conferences](https://kelvapp.com/lds-conferences/) |
 
 Each landing page is its own repository — a change there is not a change here. The
 exception is Earnings, whose page lives in `earnings/` because its app repo is private
